@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — KeyFlow</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f7f7fb; --card: #ffffff; --text: #16171d; --muted: #5a5d6c; --accent: #5856d6; --border: #e5e6ef; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f111a; --card: #181b28; --text: #f3f4fa; --muted: #a1a6bc; --accent: #8280ff; --border: #2a2e42; }
+    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px; }
+    header a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    .brand { font-size: 19px; font-weight: 700; color: var(--text); }
+    nav a { margin-left: 16px; }
+    nav a:hover { color: var(--accent); }
+    .doc { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    h1 { margin-top: 0; font-size: 28px; letter-spacing: -0.02em; }
+    h2 { margin-top: 26px; font-size: 18px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../">KeyFlow</a>
+      <nav>
+        <a href="../">Home</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </header>
+
+    <article class="doc">
+      <h1>KeyFlow Privacy Policy</h1>
+      <p class="meta">Last updated: December 3, 2026</p>
+
+      <p>KeyFlow is a custom keyboard for iPhone with optional AI writing tools. We operate no servers and no user accounts, and we do not collect analytics, advertising identifiers, or crash reports.</p>
+
+      <h2>What stays on your iPhone</h2>
+      <ul>
+        <li><strong>Everything you type with Full Access off.</strong> The keyboard sends nothing over the network.</li>
+        <li><strong>On-device Apple Intelligence rewrites.</strong> When the On-Device route is selected, rewrites run locally on your iPhone using Apple Intelligence. Nothing leaves your device.</li>
+        <li><strong>Learned words, recent emoji, snippets, themes, custom actions, and “Write like me” samples.</strong> Stored only on your iPhone in KeyFlow’s private App Group container.</li>
+        <li><strong>Your profile details</strong> (name, emails, phones, addresses). Never sent to any AI provider. Fill from Contacts uses Apple’s system picker and receives only the single contact card you choose.</li>
+        <li><strong>Your OpenAI API key.</strong> Stored exclusively in the iOS Keychain on this device.</li>
+        <li><strong>Screenshots shared to KeyFlow Reply.</strong> Text recognition runs on-device; images are never uploaded.</li>
+        <li><strong>Text copied from KeyFlow &amp; temporary clips.</strong> Copied text is stored in the device-only clipboard (excluded from Universal Clipboard) with a 5-minute expiry. Optional temporary clips captured in the Snippets strip stay strictly in memory for up to 5 minutes, are capped at 5 items, and are never written to disk.</li>
+        <li><strong>JSON backups.</strong> Optional backups exported from <strong>Setup › Keyboard Settings</strong> contain only your snippets, custom actions, profile details, voice samples, and keyboard preferences. API keys, sign-in sessions, and consent choices are never exported.</li>
+      </ul>
+
+      <h2>What is sent, and when</h2>
+      <p>KeyFlow sends text to <strong>OpenAI</strong> only when you choose the OpenAI API route, grant data-sharing permission, turn on Allow Full Access, and explicitly tap a button that starts a request:</p>
+      <table>
+        <thead>
+          <tr><th>Action</th><th>Data sent to OpenAI</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Send</strong>, <strong>Retry</strong>, a refine chip, or <strong>Tell it…</strong></td>
+            <td>The text shown for review in the AI drawer (selection, message box, pasted text, or question), the chosen action/instructions, the previous result when refining, your “Write like me” samples if enabled, and for questions the current date, time zone, and region.</td>
+          </tr>
+          <tr>
+            <td><strong>Transcribe</strong> in the KeyFlow app</td>
+            <td>The audio recording you just made. The keyboard extension never records audio.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Requests use your own OpenAI API key with storage disabled (<code>store: false</code>). OpenAI may retain API request content for up to 30 days for abuse monitoring under its standard terms. See <a href="https://openai.com/policies/privacy-policy/">OpenAI’s Privacy Policy</a> and <a href="https://developers.openai.com/api/docs/guides/your-data">API Data Controls</a>.</p>
+      <p>KeyFlow does not sell data, track you across apps, or share data with anyone other than the provider you explicitly select.</p>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li>Turn off <strong>Allow Full Access</strong> in Settings → General → Keyboard → Keyboards → KeyFlow. Core typing, swipe-to-type, snippets, emoji search, and the calculator continue to work offline.</li>
+        <li>Revoke data sharing in KeyFlow’s <strong>AI Route</strong> tab at any time. Any request in progress is cancelled immediately.</li>
+        <li>Remove your API key in <strong>AI Route</strong>, clear learned words in <strong>Setup › Keyboard Settings</strong>, or delete the KeyFlow app to remove all local data.</li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>KeyFlow is not directed to children under 13.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy? Open a request on the <a href="https://github.com/Kxd395/keyflow-site/issues">KeyFlow Support &amp; Privacy portal</a>.</p>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — KeyFlow</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f7f7fb; --card: #ffffff; --text: #16171d; --muted: #5a5d6c; --accent: #5856d6; --border: #e5e6ef; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f111a; --card: #181b28; --text: #f3f4fa; --muted: #a1a6bc; --accent: #8280ff; --border: #2a2e42; }
+    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px; }
+    header a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    .brand { font-size: 19px; font-weight: 700; color: var(--text); }
+    nav a { margin-left: 16px; }
+    nav a:hover { color: var(--accent); }
+    .doc { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    h1 { margin-top: 0; font-size: 28px; letter-spacing: -0.02em; }
+    h2 { margin-top: 26px; font-size: 18px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../">KeyFlow</a>
+      <nav>
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <article class="doc">
+      <h1>KeyFlow Support</h1>
+
+      <h2>Add the KeyFlow keyboard</h2>
+      <ol>
+        <li>Open <strong>Settings › General › Keyboard › Keyboards</strong>.</li>
+        <li>Tap <strong>Add New Keyboard</strong>, then tap <strong>KeyFlow</strong>.</li>
+        <li>In any text field, hold the globe key and select <strong>KeyFlow</strong>.</li>
+      </ol>
+
+      <h2>Turn on AI features</h2>
+      <ol>
+        <li>In <strong>Settings › General › Keyboard › Keyboards</strong>, tap <strong>KeyFlow</strong>.</li>
+        <li>Turn on <strong>Allow Full Access</strong>.</li>
+        <li>Open the KeyFlow app and tap <strong>AI Route</strong>.</li>
+        <li>Select <strong>On-Device</strong> (Apple Intelligence) or add your OpenAI API key and tap <strong>Allow</strong>.</li>
+      </ol>
+      <p>The toolbar shows <strong>AI ready</strong> when setup is complete.</p>
+
+      <h2>Rewrite text</h2>
+      <ol>
+        <li>In any text field, tap <strong>AI Rewrite</strong>.</li>
+        <li>To rewrite only part of the text, select that part first.</li>
+        <li>Select an action, for example <strong>Make Concise</strong>.</li>
+        <li>Tap <strong>Send</strong> and read the result (tap <strong>Diff</strong> to view highlighted changes).</li>
+        <li>Tap <strong>Use in Message</strong> to replace your text, or tap <strong>Copy</strong>.</li>
+        <li>To restore your original text after replacing, tap <strong>Undo</strong> in the confirmation banner.</li>
+      </ol>
+
+      <h2>Fix a problem</h2>
+      <table>
+        <thead>
+          <tr><th>Problem</th><th>Do this</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>The toolbar shows <strong>Offline</strong>.</td><td>Turn on <strong>Allow Full Access</strong> for KeyFlow in Settings.</td></tr>
+          <tr><td>The toolbar shows <strong>Set up AI</strong>.</td><td>In the KeyFlow app, open <strong>AI Route</strong>. Select On-Device or add your OpenAI API key and tap <strong>Allow</strong>.</td></tr>
+          <tr><td>The drawer shows <strong>Couldn’t read all of your selection</strong>.</td><td>Tap <strong>Copy</strong> in the app, tap <strong>Paste</strong> in the drawer, then tap <strong>Send</strong>.</td></tr>
+          <tr><td><strong>Use in Message</strong> is not available.</td><td>Tap <strong>Copy</strong>, then paste the result into your text.</td></tr>
+          <tr><td>KeyFlow does not show in the list of keyboards.</td><td>Delete the KeyFlow app, install it again, and add the keyboard again.</td></tr>
+          <tr><td>A replacement is not correct.</td><td>Tap <strong>Undo</strong> in the confirmation banner, or swipe left with three fingers to undo in the host app.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Quick tips</h2>
+      <ul>
+        <li><strong>Swipe to Type:</strong> Glide across the letters to type words; tap Backspace right after to undo the word.</li>
+        <li><strong>Snippet Quick Triggers:</strong> Add a shortcut such as <code>;omw</code> to any snippet, then type it and press Space to expand offline.</li>
+        <li><strong>Temporary Clips:</strong> With Full Access on, tap <strong>+ Clip</strong> in the Snippets strip to keep up to 5 recent clips in memory for 5 minutes.</li>
+        <li><strong>Backup &amp; Restore:</strong> Export or import your snippets and settings as JSON in <strong>Setup › Keyboard Settings</strong> (API keys are never exported).</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>Need help or want to report an issue? Visit the <a href="https://github.com/Kxd395/keyflow-site/issues">KeyFlow Support portal</a>.</p>
+    </article>
+  </div>
+</body>
+</html>
