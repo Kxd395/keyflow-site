@@ -45,7 +45,8 @@
       <ul>
         <li><strong>Everything you type with Full Access off.</strong> The keyboard sends nothing over the network.</li>
         <li><strong>On-device Apple Intelligence rewrites.</strong> When the On-Device route is selected, rewrites run locally on your iPhone using Apple Intelligence. Nothing leaves your device.</li>
-        <li><strong>Learned words, recent emoji, snippets, themes, custom actions, and “Write like me” samples.</strong> Stored only on your iPhone in KeyFlow’s private App Group container.</li>
+        <li><strong>Snippets, themes, custom actions, and “Write like me” samples.</strong> Stored only on your iPhone in KeyFlow’s private App Group container.</li>
+        <li><strong>Learned autocorrect words and recent emoji.</strong> Stored only on your iPhone in the keyboard extension’s local preferences (never uploaded).</li>
         <li><strong>Your profile details</strong> (name, emails, phones, addresses). Never sent to any AI provider. Fill from Contacts uses Apple’s system picker and receives only the single contact card you choose.</li>
         <li><strong>Your OpenAI API key.</strong> Stored exclusively in the iOS Keychain on this device.</li>
         <li><strong>Screenshots shared to KeyFlow Reply.</strong> Text recognition runs on-device; images are never uploaded.</li>
@@ -62,7 +63,7 @@
         <tbody>
           <tr>
             <td><strong>Send</strong>, <strong>Retry</strong>, a refine chip, or <strong>Tell it…</strong></td>
-            <td>The text shown for review in the AI drawer (selection, message box, pasted text, or question), the chosen action/instructions, the previous result when refining, your “Write like me” samples if enabled, and for questions the current date, time zone, and region.</td>
+            <td>The text shown for review in the AI drawer (selection, message box, pasted text, or question), the chosen action/instructions, the previous result when refining, your “Write like me” samples if enabled, and for questions the current date, time zone, and region. When <strong>Live Answers</strong> is on, questions and <code>[[ ]]</code> inline answers may also ask OpenAI to search the web.</td>
           </tr>
           <tr>
             <td><strong>Transcribe</strong> in the KeyFlow app</td>
@@ -70,7 +71,7 @@
           </tr>
         </tbody>
       </table>
-      <p>Requests use your own OpenAI API key with storage disabled (<code>store: false</code>). OpenAI may retain API request content for up to 30 days for abuse monitoring under its standard terms. See <a href="https://openai.com/policies/privacy-policy/">OpenAI’s Privacy Policy</a> and <a href="https://developers.openai.com/api/docs/guides/your-data">API Data Controls</a>.</p>
+      <p>Rewrite and Ask requests use your own OpenAI API key with Responses API storage disabled (<code>store: false</code>). Audio transcription sends your recording to OpenAI’s transcription endpoint using your API key. OpenAI may retain API request content for up to 30 days for abuse monitoring under its standard terms. See <a href="https://openai.com/policies/privacy-policy/">OpenAI’s Privacy Policy</a> and <a href="https://developers.openai.com/api/docs/guides/your-data">API Data Controls</a>.</p>
       <p>KeyFlow does not sell data, track you across apps, or share data with anyone other than the provider you explicitly select.</p>
 
       <h2>Your choices</h2>
